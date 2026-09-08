@@ -84,7 +84,7 @@ If this project helped you find the stars, consider supporting its continued dev
 ## 🔗 Community & Links
 
 - 🌐 **Official Website**: [veiledcosmos.netlify.app](https://veiledcosmos.netlify.app)
-- 📸 **Instagram**: [@veiledcosmos](https://instagram.com/veiledcosmos)
+
 
 ---
 
