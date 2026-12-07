@@ -85,6 +85,12 @@ If this project helped you find the stars, consider supporting its continued dev
 
 - 🌐 **Official Website**: [veiledcosmos.netlify.app](https://veiledcosmos.netlify.app)
 
+See in Action: 
+
+https://youtube.com/shorts/8vaf8zzTPIc?is=_UNbjYZ3xeinshpr
+
+https://youtube.com/shorts/lijPbdgazbU?is=Km03LDzyQt7VB5Qi
+
 
 ---
 
