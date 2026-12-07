@@ -517,7 +517,7 @@ const cycleSeason = () => {
             <p style={styles.modalText}>This interface helps you move the ESP32 telescope mount to planets and deep sky objects using simple controls.</p>
             <h3 style={styles.modalSubTitle}>Setup Instructions</h3>
             <ol style={styles.modalList}>
-              <li><strong>Hardware Setup</strong>: Connect NEMA 17 motors to RA and DEC axes of your Orion StarBlast mount. Wire to ESP32 pins (RA: 12/14, DEC: 27/26). Power the ESP32 and motors.</li>
+              <li><strong>Hardware Setup</strong>: Connect NEMA 17 motors to RA and DEC axes of your Orion Skyview PRO 8 or other similar mount. Wire to ESP32 pins (RA: 12/14, DEC: 27/26). Power the ESP32 and motors.</li>
               <li><strong>Upload ESP32 Code</strong>: Flash the <code>esp32_code.ino</code> file to your ESP32 using Arduino IDE. Ensure WiFi AP "VeiledCosmos_Mount" is created.</li>
               <li><strong>Start the App</strong>: Run <code>npm run dev</code> in the project folder. Open the app in your browser.</li>
               <li><strong>Connect to Mount</strong>: Connect your device to the ESP32's WiFi network. The app will poll for status.</li>
